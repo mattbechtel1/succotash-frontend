@@ -16,7 +16,7 @@
     "clsx": "^1.2.1",
     "date-fns": "^2.29.3",
     "express": "^5.2.1",
-    "markdown-to-jsx": "^6.11.4",
+    "markdown-to-jsx": "^7.4.0",
     "material-ui-image": "^3.3.2",
     "moment": "^2.31.0",
     "react": "^16.14.0",
